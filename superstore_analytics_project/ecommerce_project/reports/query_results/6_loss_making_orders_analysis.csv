@@ -1,0 +1,10 @@
+product_category,ship_mode,num_loss_orders,total_loss,avg_discount
+Furniture,Delivery Truck,573,-360551.17,0.052
+Office Supplies,Regular Air,2139,-220883.53,0.052
+Technology,Regular Air,690,-212540.06,0.052
+Technology,Delivery Truck,70,-132236.55,0.05
+Furniture,Regular Air,305,-64718.74,0.053
+Technology,Express Air,121,-37617.99,0.051
+Office Supplies,Express Air,281,-35697.6,0.054
+Office Supplies,Delivery Truck,41,-27937.92,0.055
+Furniture,Express Air,44,-10319.45,0.047

@@ -1,0 +1,5 @@
+discount_band,num_orders,avg_profit_margin_pct,total_profit
+No Discount,756,-7.4,188188.77
+Low (0-5%),3906,-11.02,828183.46
+Medium (5-10%),3732,-16.85,505879.74
+High (>10%),5,-21.0,-483.99
